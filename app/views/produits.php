@@ -1,6 +1,6 @@
 <section style="max-width:1280px;margin:0 auto;padding:40px 40px 24px">
 <div style="font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6B6358;margin-bottom:24px">
-    <a href="/">Accueil</a> &nbsp;/&nbsp; <span style="color:#1F1B16;font-weight:700">Produits</span>
+<a href="/">Accueil</a> &nbsp;/&nbsp; <span style="color:#1F1B16;font-weight:700">Produits</span>
 </div><h1 style="font-family:'Fraunces',Georgia,serif;font-size:64px;font-weight:400;margin:0 0 28px">
 <?= htmlspecialchars($titre_page) ?></h1><div style="display:flex;flex-wrap:wrap;gap:12px 28px;border-bottom:1.5px solid #1F1B16;padding-bottom:24px">
 <a href="/produits" style="font-weight:700;color:<?= $active===null?'#B4472B':'#1F1B16' ?>">Tout</a><?php foreach ($categories as $cat): ?>
